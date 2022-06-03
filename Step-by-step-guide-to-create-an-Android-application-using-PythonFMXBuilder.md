@@ -7,13 +7,27 @@
 
 ## Project Setup
 
+* Press on the **New project** in the Project explorer section. Enter the name of the Android app that you want to build here. I've set it to **Frames** here as we're using `Frame` component of DelphiFMX package:
+
+![image](https://user-images.githubusercontent.com/17174106/171829996-89eb5b40-e425-482a-a782-89b933e2f66b.png)
+
+* Add any supporting files that you use as part of your application's `main.py` code. One of the best practices is to take a modular approach in building your application. As per the modular approach, we can write all the implementation in another Python files and call them from the main application Python file. Here, I added the `frames_implementation.py` file from our GitHub samples using **right click on mouse>Add file**;
+
+![image](https://user-images.githubusercontent.com/17174106/171834607-dd9edfa7-4d79-4b4f-b14a-fe12718fb41b.png)
+
+* Then copy and paste your main application code to the `main.py` code editor space. Here, I copy-pasted the `frames_init.py` from our GitHub samples;
+
+![image](https://user-images.githubusercontent.com/17174106/171835401-7e905d94-ae4d-44c9-9c0d-dec883afa5de.png)
+
+
 * Press on the Project button here: 
 
 ![image](https://user-images.githubusercontent.com/17174106/170802753-9abbbed3-21c1-4ab9-ad3e-83781e0fa088.png)
-* It opens up a slider window from right to set up all the Project details.
-* Set the name of your application in the **Application Name** and **Package Name** fields. In my case, observe the yellow highlight in the image where I've set the name as **icon_splash**:
 
-![image](https://user-images.githubusercontent.com/17174106/170811387-d3025005-ca18-4a03-a3ae-0477b0f8fa8e.png)
+* It opens up a slider window from right to set up all the Project details.
+* You can see the name of your application is already set in the **Application Name** and **Package Name** fields. In my case, it is **Frames** which we've set at starting:
+
+![image](https://user-images.githubusercontent.com/17174106/171837345-d2ef40b5-8654-4f47-a31d-cd2bb34c3a2f.png)
 
 * Provide the version information in the **Version Info** section. It depends upon your release schedule information.
 
