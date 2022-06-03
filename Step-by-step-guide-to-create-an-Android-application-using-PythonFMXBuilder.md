@@ -11,11 +11,11 @@
 
 ![image](https://user-images.githubusercontent.com/17174106/171829996-89eb5b40-e425-482a-a782-89b933e2f66b.png)
 
-* Add any supporting files that you use as part of your application's `main.py` code. One of the best practices is to take a modular approach in building your application. As per the modular approach, we can write all the implementation in another Python files and call them from the main application Python file. Here, I added the `frames_implementation.py` file from our GitHub samples using **right click on mouse>Add file**;
+* Add any supporting files that you use as part of your application's `main.py` code. One of the best practices is to take a modular approach in building your application. As per the modular approach, we can write all the implementation in another Python files and call them from the main application Python file. Here, I added the [`frame_implementation.py`](https://github.com/Embarcadero/PythonFMXBuilder/blob/main/Samples/Frames/frames_implementation.py) file from our GitHub samples using **right click on mouse>Add file**;
 
 ![image](https://user-images.githubusercontent.com/17174106/171834607-dd9edfa7-4d79-4b4f-b14a-fe12718fb41b.png)
 
-* Then copy and paste your main application code to the `main.py` code editor space. Here, I copy-pasted the `frames_init.py` from our GitHub samples;
+* Then copy and paste your main application code to the `main.py` code editor space. Here, I copy-pasted the [`frames_init.py`](https://github.com/Embarcadero/PythonFMXBuilder/blob/main/Samples/Frames/frames_init.py) from our GitHub samples;
 
 ![image](https://user-images.githubusercontent.com/17174106/171835401-7e905d94-ae4d-44c9-9c0d-dec883afa5de.png)
 
@@ -42,10 +42,6 @@
 ![image](https://user-images.githubusercontent.com/17174106/170815529-feeaff7d-f0b9-4fb3-ae20-a4cd882b8540.png)
 
 **Note**: After setting all this Project options press on the **Save** button at the bottom.
-
-## Open/write your Python code
-
-We have an option to open up a pre-existing Python code file into the code editing space. Currently, we've only a capability of just a notepad. We've plans to support basic code editing functionalities in future releases. So, our current suggestion is to write and develop your application in any other code editor and open it using the **File>Open** menu on the Menu bar.
 
 ## Connect your device
 
