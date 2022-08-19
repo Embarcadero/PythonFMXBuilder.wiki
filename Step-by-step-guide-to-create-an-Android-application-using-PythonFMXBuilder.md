@@ -1,19 +1,26 @@
 ## Environment Setup
 
-* Install and setup the Android SDK using the following wiki guide: https://github.com/Embarcadero/PythonFMXBuilder/wiki/Android-SDK-guide
-* Install and setup the Java JDK using the following wiki guide: https://github.com/Embarcadero/PythonFMXBuilder/wiki/Open-JDK-guide
+* Download, Install, and set up the Android SDK using the following wiki guide: https://github.com/Embarcadero/PythonFMXBuilder/wiki/Android-SDK-guide
+* Download, Install, and set up the Java JDK using the following wiki guide: https://github.com/Embarcadero/PythonFMXBuilder/wiki/Open-JDK-guide
+* Leave the **Debugger Settings** as they are, which will be filled automatically:
 
-**Now the environment to build an Android application is set**
+![PythonFMXBuilderGUI_Debugger_Settings](https://user-images.githubusercontent.com/17174106/185667805-7b77ff5b-9a6d-406a-8956-123c7fb97200.png)
+
+**Now the environment to build an Android application is set.**
 
 ## Project Setup
 
-* Press on the **New project** in the Project explorer section. Enter the name of the Android app that you want to build here. I've set it to **Frames** here as we're using `Frame` component of DelphiFMX package:
+* Click on the option **Project > New project** in the Project explorer section. Enter the name of the Android app that you want to build here. I've set it to **Frames** here as we're using `Frame` component of DelphiFMX package:
 
-![image](https://user-images.githubusercontent.com/17174106/171829996-89eb5b40-e425-482a-a782-89b933e2f66b.png)
+![Builder_New_project](https://user-images.githubusercontent.com/17174106/185670666-382e5271-821d-4af7-bc1c-32e80769d2f4.png)
 
-* Add any supporting files that you use as part of your application's `main.py` code. One of the best practices is to take a modular approach in building your application. As per the modular approach, we can write all the implementation in another Python files and call them from the main application Python file. Here, I added the [`frame_implementation.py`](https://github.com/Embarcadero/PythonFMXBuilder/blob/main/Samples/Frames/frames_implementation.py) file from our GitHub samples using **right click on mouse>Add file**;
+![New_project_window](https://user-images.githubusercontent.com/17174106/185670863-2d386676-534b-45b4-a460-ec9a2ff2560b.png)
 
-![image](https://user-images.githubusercontent.com/17174106/171834607-dd9edfa7-4d79-4b4f-b14a-fe12718fb41b.png)
+* You can check the  "**Create Main File**" option if you want the Builder to create a default main script file for you.
+* Add your Python script files and any other supporting project files that you use to create your application. One of the best practices is to take a modular approach in building your application. As per the modular approach, we can write all the implementations in separate Python files and call them from the main application Python file. Here, I added the [`frames.py`](https://github.com/Embarcadero/PythonFMXBuilder/blob/main/Samples/Frames/frames.py) and [`frames_main.py`](https://github.com/Embarcadero/PythonFMXBuilder/blob/main/Samples/Frames/frames_main.py) files from our GitHub samples using **right click on mouse > Add file** on the right-sided Project explorer window;
+
+![proj_files](https://user-images.githubusercontent.com/17174106/185675495-b6e5d49c-b984-47dd-a4b4-ccec5d5e7e28.png)
+
 
 * Then copy and paste your main application code to the `main.py` code editor space. Here, I copy-pasted the [`frames_init.py`](https://github.com/Embarcadero/PythonFMXBuilder/blob/main/Samples/Frames/frames_init.py) from our GitHub samples;
 
