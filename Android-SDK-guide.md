@@ -58,11 +58,12 @@ This should output something like;
 Now we can provide the path of _`android_sdk`_ folder as a base path to extract all other tools automatically. The steps to follow are:
 
 * Run/Open the PythonFMXBuilder application
-* Press on the Environment set up button;
-![image](https://user-images.githubusercontent.com/17174106/170238073-02700339-b4cf-43ab-a853-53aaa1f84508.png)
+* Set up the Environment using _`Tools > Update Environment`_ or the Environment set up button;
+![PythonFMXBuilderGUI_Update_env](https://user-images.githubusercontent.com/17174106/185662004-fa900174-4b70-4375-862a-62136433cc1b.png)
 * A new slider window will appear from the right side. Please clear/delete all the paths in the **SDK Settings**
-* Then please provide the _`android_sdk`_ path in the `SDK base path` in the **SDK Settings**. Just press on any of the other path placeholder boxes. This will trigger an automatic loading of all other paths in the **SDK Settings**
+* Then please provide the _`android_sdk`_ path in the `SDK base path` in the **SDK Settings**. Then press the **Tab** button or just press on any other path placeholder boxes. This will trigger an automatic loading of all other paths in the **SDK Settings**
 
 Here, in my case;
 
-![image](https://user-images.githubusercontent.com/17174106/170240556-42b5dfd3-4dda-47cf-904b-b7178d9bc439.png)
+![PythonFMXBuilderGUI_SDK_Settings](https://user-images.githubusercontent.com/17174106/185662458-2e7ba5c6-9583-4b82-a60e-10f2c6e46953.png)
+
